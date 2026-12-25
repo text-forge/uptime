@@ -58,20 +58,20 @@
     "url": "https://raw.githubusercontent.com/text-forge/mp/refs/heads/main/packages.json",
     "icon": "https://icons.duckduckgo.com/ip3/raw.githubusercontent.com.ico",
     "slug": "marketplace-api-packages-information",
-    "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.99%",
+    "status": "up",
+    "uptime": "99.90%",
+    "uptimeDay": "72.36%",
+    "uptimeWeek": "96.05%",
+    "uptimeMonth": "99.09%",
+    "uptimeYear": "99.90%",
     "time": 151,
-    "timeDay": 80,
+    "timeDay": 103,
     "timeWeek": 147,
     "timeMonth": 159,
     "timeYear": 151,
     "dailyMinutesDown": {
       "2026-07-08": 45,
-      "2026-12-25": 0
+      "2026-12-25": 398
     }
   }
 ]
